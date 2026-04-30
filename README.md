@@ -9,20 +9,28 @@ A structured collection of technical interview questions and answers organized b
 ```
 interview-preparation/
 ├── golang/
-│   ├── golang-begineer.md          (95+ questions)
-│   ├── golang-intermediate.md      (95+ questions)
-│   └── golang-backend-scenarios.md (75+ questions)
+│   ├── golang-begineer.md              (95+ questions)
+│   ├── golang-intermediate.md          (95+ questions)
+│   └── golang-backend-scenarios.md     (75+ questions)
 ├── java/
-│   ├── java-beginner.md            (95+ questions)
-│   ├── java-intermediate.md        (95+ questions)
-│   └── java-backend-scenarios.md   (95+ questions)
+│   ├── java-beginner.md                (95+ questions)
+│   ├── java-intermediate.md            (95+ questions)
+│   └── java-backend-scenarios.md       (95+ questions)
+├── react/
+│   ├── react-beginner.md               (40 questions)
+│   ├── react-intermediate.md           (25 questions)
+│   └── react-frontend-scenarios.md     (20 questions)
+├── angular/
+│   ├── angular-beginner.md             (20 questions)
+│   ├── angular-intermediate.md         (23 questions)
+│   └── angular-frontend-scenarios.md   (20 questions)
 ├── design-patterns/
-│   ├── creational-patterns.md      (24 questions)
-│   ├── structural-patterns.md      (22 questions)
-│   └── behavioral-patterns.md      (27 questions)
+│   ├── creational-patterns.md          (24 questions)
+│   ├── structural-patterns.md          (22 questions)
+│   └── behavioral-patterns.md          (27 questions)
 ├── aws/
-│   ├── compute.md                  (20 questions)
-│   ├── storage-and-databases.md    (22 questions)
+│   ├── compute.md                      (20 questions)
+│   ├── storage-and-databases.md        (22 questions)
 │   └── networking-security-messaging.md (25 questions)
 └── system-design/
     ├── url-shortener.md
@@ -133,6 +141,79 @@ interview-preparation/
 
 ---
 
+## ⚛️ React
+
+| File | Level | Topics |
+|------|-------|--------|
+| [react-beginner.md](./react/react-beginner.md) | Beginner | JSX, components, props, state, hooks (useState, useEffect, useRef, useContext, useReducer), events, forms, fragments, portals, StrictMode |
+| [react-intermediate.md](./react/react-intermediate.md) | Intermediate | Fiber, startTransition, useDeferredValue, React Query, forwardRef, useImperativeHandle, compound components, render props, HOCs, React Router v6, testing (RTL), RSC, signals |
+| [react-frontend-scenarios.md](./react/react-frontend-scenarios.md) | Scenarios | App architecture, code splitting, auth, API error handling, infinite scroll, optimistic updates, debounced search, React Hook Form, virtual scrolling, WebSocket, drag-and-drop, theming, security (XSS) |
+
+### React Topics Covered
+
+- Virtual DOM, reconciliation (Fiber), render phases, commit phase, concurrent mode
+- JSX — compilation, rules, expressions, fragments
+- Props, state, controlled vs uncontrolled components, lifting state up
+- Hooks — `useState`, `useEffect`, `useLayoutEffect`, `useRef`, `useContext`, `useReducer`, `useMemo`, `useCallback`, `useId`, `useImperativeHandle`
+- Rules of Hooks, custom Hooks, stale closures
+- Component lifecycle — mount, update, unmount equivalents with Hooks
+- Context API — provider pattern, when not to use it, context splitting
+- Performance — `React.memo`, `useMemo`, `useCallback`, `startTransition`, `useDeferredValue`
+- Code splitting — `React.lazy`, `Suspense`, route-level splitting
+- Error Boundaries, Portals, `StrictMode`
+- Patterns — compound components, render props, HOC, provider pattern
+- React Router v6 — routes, params, query params, protected routes, `useNavigate`
+- Forms — controlled, uncontrolled, React Hook Form, Zod validation, multi-step
+- Data fetching — `useEffect` patterns, TanStack Query (caching, infinite scroll, optimistic updates)
+- State management — local state, Context + useReducer, Zustand vs Redux
+- Testing — React Testing Library, `getBy`/`queryBy`/`findBy`, async tests, mocking
+- React 18 — automatic batching, `createRoot`, `startTransition`
+- React 19 — `use` Hook, Server Components, Server Actions
+- Security — XSS prevention, `dangerouslySetInnerHTML`, token storage
+- Accessibility — ARIA, semantic HTML, focus management, keyboard navigation
+
+---
+
+## 🅰️ Angular
+
+| File | Level | Topics |
+|------|-------|--------|
+| [angular-beginner.md](./angular/angular-beginner.md) | Beginner | Components, NgModules, data binding, directives, pipes, DI, lifecycle hooks, @Input/@Output, HttpClient, AsyncPipe, reactive forms, routing, Change Detection, Signals |
+| [angular-intermediate.md](./angular/angular-intermediate.md) | Intermediate | RxJS operators (switchMap, mergeMap, concatMap, exhaustMap), Subject/BehaviorSubject, memory leak prevention, DI hierarchy, InjectionToken, OnPush, Route Guards, HTTP interceptors, NgRx, Standalone Components, signal inputs/outputs, effect() |
+| [angular-frontend-scenarios.md](./angular/angular-frontend-scenarios.md) | Scenarios | App architecture, reusable table, caching interceptor, token refresh, loading indicator, FormArray, custom validators, SSR (Angular Universal), @defer, RBAC, i18n, file upload, stepper forms, WebSocket, notification system, performance profiling |
+
+### Angular Topics Covered
+
+- Angular vs AngularJS vs React — architecture, DI, change detection
+- Components — `@Component`, template, styles, `selector`, lifecycle hooks
+- NgModules — `declarations`, `imports`, `providers`, `exports`, `bootstrap`
+- Standalone Components — Angular 14+; bootstrapApplication, provideRouter
+- Data binding — interpolation, property binding, event binding, two-way (`ngModel`)
+- Structural directives — `*ngIf`, `*ngFor` (trackBy), `*ngSwitch`
+- Attribute directives — `ngClass`, `ngStyle`, custom directives
+- Built-in and custom Pipes — `async`, `date`, `currency`, `PipeTransform`
+- Dependency Injection — hierarchical injectors, `providedIn`, `InjectionToken`, decorators
+- HttpClient — Observables, typed responses, interceptors, error handling, retry
+- RxJS — `Observable` vs `Promise`, `Subject`, `BehaviorSubject`, `ReplaySubject`
+- RxJS operators — `map`, `filter`, `switchMap`, `mergeMap`, `concatMap`, `exhaustMap`, `debounceTime`, `distinctUntilChanged`, `takeUntil`, `forkJoin`, `combineLatest`
+- Memory leak prevention — `takeUntilDestroyed`, `async` pipe, `Subject` destroy pattern
+- Change Detection — Default vs OnPush, `ChangeDetectorRef`, Zone.js, zoneless
+- Angular Signals (v16+) — `signal()`, `computed()`, `effect()`, signal inputs/outputs (v17+)
+- Reactive Forms — `FormBuilder`, `FormGroup`, `FormControl`, `FormArray`, `Validators`
+- Template-Driven Forms — `ngModel`, `ngForm`, template references
+- Custom validators — synchronous, asynchronous, cross-field
+- Angular Router — routes, lazy loading, `RouterLink`, `ActivatedRoute`, `Router`
+- Route Guards — `canActivate`, `canDeactivate`, `resolve`, functional guards
+- NgRx — actions, reducers, effects, selectors, `createFeature`, meta-reducers
+- Angular Universal / SSR — server rendering, `TransferState`, platform checks
+- `@defer` (v17+) — lazy template loading with `on viewport/idle/interaction`
+- Testing — `TestBed`, `ComponentFixture`, `HttpClientTestingModule`, spy objects
+- Performance — OnPush, `trackBy`, lazy loading, CDK virtual scrolling, `@defer`, Web Workers
+- Security — XSS, CSRF, HttpOnly cookies, route-level RBAC, permission directives
+- Internationalization — Angular i18n, ngx-translate, runtime language switching
+
+---
+
 ## 🎨 Design Patterns
 
 | File | Patterns Covered |
@@ -185,11 +266,11 @@ Each system design document includes:
 
 1. **Start with Beginner** for your language — verify fundamentals are solid
 2. **Work through Intermediate** — focus on code traps and concurrency
-3. **Study Backend Scenarios** before system design or practical interview rounds
+3. **Study Backend/Frontend Scenarios** before practical interview rounds
 4. **Study Design Patterns** — understand *intent*, not just code
 5. **Review AWS** — essential for any backend/cloud role
 6. **Practice System Design** — trace through each design aloud as if in an interview
-7. **Cross-reference Go ↔ Java** — comparing approaches accelerates learning
+7. **Cross-reference Go ↔ Java** and **React ↔ Angular** — comparing approaches accelerates learning
 
 ---
 
@@ -205,3 +286,9 @@ Each system design document includes:
 - [ ] Can you implement Singleton in Go using `sync.Once`?
 - [ ] Can you describe the Strategy vs Command vs Template Method difference?
 - [ ] Do you know what IAM roles vs users are, and which to use for EC2?
+- [ ] Can you explain the difference between `switchMap`, `mergeMap`, and `exhaustMap`?
+- [ ] Can you implement a debounced search with RxJS in Angular?
+- [ ] Do you know when to use `useMemo` vs `useCallback` vs `React.memo`?
+- [ ] Can you implement optimistic updates with React Query?
+- [ ] Can you explain Angular Signals vs Zone.js change detection?
+- [ ] Do you know the difference between `OnPush` and `Default` change detection?
